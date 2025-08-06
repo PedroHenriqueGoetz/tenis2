@@ -1,0 +1,113 @@
+* Remove margens e preenchimentos padrão de todos os elementos e define o box-sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*a fonte e a cor de fundo*/
+body {
+  font-family: Arial, sans-serif;
+  background-color: #dce8db;
+}
+
+/* 
+.container é o layout principal da página
+display: grid para dividir a página em linhas e colunas fixas,
+
+*/
+.container {
+  display: grid; /* Ativa o Grid Layout */
+  grid-template-columns: 200px 1fr; /* Cria 2 colunas: 200px */
+  grid-template-rows: 80px auto; /* Cria 2 linhas: 80px  */
+  height: 100vh; /* Ocupa 100% da altura da tela */
+  gap: 10px; /* Espaçamento entre linhas e colunas do grid */
+  padding: 10px; /* Espaçamento interno */
+}
+
+/* Cabeçalho da página ocupa toda a largura das colunas */
+header {
+  grid-column: 1 / -1; /* Faz o cabeçalho ocupar da primeira à última coluna */
+  display: flex; /* Flexbox para alinhar os itens horizontalmente */
+  align-items: center; /* Centraliza os itens verticalmente */
+  background-color: #dce8db; /* Mesma cor do fundo */
+  gap: 10px; /* Espaçamento entre os itens */
+  padding: 0 20px; /* Espaço nas laterais */
+}
+
+/* Define o tamanho do logo */
+.logo {
+  width: 100px;
+}
+
+/* Estiliza o campo de busca no cabeçalho */
+header input {
+  flex: 1; /* Faz o input crescer para ocupar o espaço disponível */
+  padding: 8px;
+  font-size: 14px;
+}
+
+/* Ícone de perfil ou carrinho */
+.icon {
+  font-size: 20px;
+  margin-left: 10px;
+  cursor: pointer; /* Muda o cursor para indicar que é clicável */
+}
+
+/* Menu lateral com lista vertical */
+.menu-lateral ul {
+  list-style: none; /* Remove os marcadores da lista */
+  display: flex;
+  flex-direction: column; /* Alinha os itens em coluna */
+  gap: 10px; /* Espaço entre os itens */
+  padding: 20px 0;
+}
+
+/* Links do menu lateral */
+.menu-lateral ul li a {
+  text-decoration: none; /* Remove o sublinhado dos links */
+  color: #000; /* Cor preta */
+  font-size: 16px;
+}
+
+/* Área principal da página (conteúdo) */
+main {
+  padding: 10px;
+}
+
+/* Estilização do banner da vitrine */
+.banner img {
+  width: 100%; /* Ocupa toda a largura do container */
+  margin-bottom: 15px;
+}
+
+/* Seção para escolher o gênero dos produtos */
+.genero {
+  display: flex;
+  justify-content: flex-end; /* Alinha à direita */
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* Seção onde os produtos são exibidos */
+.produtos {
+  display: flex;
+  gap: 20px; /* Espaço entre os produtos */
+  justify-content: space-around; /* Distribui os produtos de forma espaçada */
+}
+
+/* Imagens dos produtos */
+.produtos img {
+  width: 200px;
+  height: auto; /* Mantém a proporção original */
+}
+
+/* Botão de navegação (seta para próxima página) */
+.flecha-proxima {
+  position: absolute; /* Posicionamento absoluto na tela */
+  right: 30px;
+  bottom: 30px;
+  font-size: 40px;
+  text-decoration: none; /* Remove sublinhado */
+}

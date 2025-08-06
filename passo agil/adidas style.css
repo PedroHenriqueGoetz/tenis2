@@ -1,0 +1,139 @@
+/* Remove as margens e paddings padrão de todos os elementos */
+/* Garante que o padding e bordas sejam incluídos no tamanho total dos elementos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+/* Define a cor de fundo da página e aplica a fonte padrão */
+body {
+  background-color: #d6e7e3;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== TOPO (HEADER) ===== */
+/* Usa Flexbox para alinhar o logo à esquerda e os ícones à direita */
+/* Aplica espaçamento interno com padding */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+/* Define a largura da logo */
+.logo {
+  width: 120px;
+}
+
+/* Organiza os ícones lado a lado com espaçamento entre eles */
+.icons {
+  display: flex;
+  gap: 20px;
+}
+
+/* Estilo de cada ícone: tamanho fixo, fundo branco, padding interno e borda arredondada */
+.icon {
+  width: 30px;
+  height: 30px;
+  background-color: white;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+/* ===== CONTEÚDO PRINCIPAL (MAIN) ===== */
+/* Usa Flexbox para centralizar o conteúdo na tela */
+/* Aplica padding e define posição relativa para posicionar a seta */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative;
+}
+
+/* ===== GRID DE PRODUTOS ===== */
+/* Usa Grid Layout para organizar os produtos */
+/* Cria 3 colunas de 220px cada e 2 linhas automáticas */
+/* Aplica espaçamento entre os itens com gap */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 220px);
+  grid-template-rows: repeat(2, auto);
+  gap: 30px;
+}
+
+/* ===== ITEM DE PRODUTO ===== */
+/* Usa Flexbox em coluna para alinhar imagem e botão verticalmente */
+/* Centraliza os itens e aplica fundo e padding */
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f2f2f2;
+  padding: 10px;
+}
+
+/* Estiliza a imagem do produto */
+/* Define altura fixa e garante que a imagem se encaixe sem distorcer */
+.item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Estilo do botão de compra */
+/* Fundo vermelho, texto branco, preenchimento interno e sem borda */
+/* Ocupa 100% da largura, centraliza o conteúdo e inclui espaço para ícone */
+.item button {
+  background-color: #ed4f35;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Tamanho fixo do ícone dentro do botão */
+button .mini-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* ===== ÁREA CENTRAL COM LOGO DA MARCA (EX: PUMA) ===== */
+/* Aplica fundo branco e centraliza o logo no espaço */
+/* Esse bloco ocupa um espaço no grid como se fosse um banner */
+.central {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Define o tamanho do logo da marca central */
+.central img {
+  width: 180px;
+}
+
+/* ===== SETA DE NAVEGAÇÃO ===== */
+/* Posição absoluta para fixar a seta na lateral direita da tela */
+/* Centraliza verticalmente com translateY */
+.arrow {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Define o tamanho da imagem da seta */
+.arrow img {
+  width: 30px;
+}

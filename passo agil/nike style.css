@@ -1,0 +1,121 @@
+/* ===== RESET GERAL ===== */
+/* Remove margens e preenchimentos padrão e facilita o controle do tamanho dos elementos */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== ESTILO GERAL DO BODY ===== */
+/* Define o fundo da página e a fonte padrão */
+body {
+  background-color: #d6e7e3;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== TOPO ===== */
+/* Usa flexbox para alinhar logo e ícones nas extremidades do header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px; /* Espaçamento interno do topo */
+}
+
+/* Define o tamanho da logo */
+.logo {
+  width: 120px;
+}
+
+/* ===== ÍCONES SUPERIORES ===== */
+/* Organiza os ícones (perfil, carrinho etc.) em linha com espaço entre eles */
+.icons {
+  display: flex;
+  gap: 20px; /* Espaço entre os ícones */
+}
+
+/* Define o tamanho e estilo dos ícones */
+.icons img {
+  width: 30px;
+  height: 30px;
+  background-color: white; /* Fundo branco para destacar o ícone */
+  padding: 5px; /* Espaço interno dentro do fundo branco */
+  border-radius: 5px; /* Bordas arredondadas deixam o visual mais amigável */
+}
+
+/* ===== CONTEÚDO PRINCIPAL ===== */
+/* Centraliza todo o conteúdo da página */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative; /* Necessário para posicionar a seta com position: absolute */
+}
+
+/* ===== GRID DE PRODUTOS ===== */
+/* Aqui usamos o CSS GRID para organizar os produtos em 3 colunas e 2 linhas */
+/* Isso facilita o alinhamento preciso e o design responsivo */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 220px); /* Três colunas de 220px cada */
+  grid-template-rows: repeat(2, auto); /* Duas linhas com altura automática */
+  gap: 30px; /* Espaço entre os itens */
+}
+
+/* ===== ITENS INDIVIDUAIS ===== */
+/* Cada item (card) é uma coluna com imagem e botão */
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f2f2f2; /* Fundo cinza claro */
+  padding: 10px;
+}
+
+/* Imagem do produto */
+.item img {
+  width: 100%; /* Ocupa toda a largura do card */
+  height: 150px;
+  object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+  margin-bottom: 10px; /* Espaço entre imagem e botão */
+}
+
+/* Botão "Comprar" */
+.item button {
+  background-color: #ed4f35; /* Cor de destaque */
+  color: white;
+  border: none; /* Sem borda para visual limpo */
+  padding: 6px 12px;
+  font-weight: bold;
+  cursor: pointer; /* Cursor em forma de mão ao passar o mouse */
+  width: 100%; /* Botão ocupa toda a largura do card */
+}
+
+/* ===== BLOCO CENTRAL COM LOGO (EX: NIKE) ===== */
+/* Centraliza a logo dentro do card central */
+.central {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tamanho da logo central */
+.central img {
+  width: 150px;
+}
+
+/* ===== SETA DIREITA ===== */
+/* Posiciona a seta para a próxima página no canto direito do main */
+.arrow {
+  position: absolute;
+  right: 10px;
+  top: 50%; /* Centraliza verticalmente */
+  transform: translateY(-50%); /* Ajusta para alinhar ao centro */
+}
+
+/* Tamanho da imagem da seta */
+.arrow img {
+  width: 30px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Passo Ágil</title>
+  <link rel="stylesheet" href="passo agil/principal style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="passo agil/logo.png.png" alt="Logo Passo Ágil" class="logo">
+      <input type="text" placeholder="Buscar...">
+      <span class="icon">🔍</span>
+      <span class="icon">🛒</span>
+      <span class="icon">👤</span>
+    </header>
+
+    <aside class="menu-lateral">
+      <ul>
+        <li><a href="#">NIKE</a></li>
+        <li><a href="#">ADIDAS</a></li>
+        <li><a href="#">PUMA</a></li>
+        <li><a href="#">FILA</a></li>
+        <li><a href="#">OLYMPIKUS</a></li>
+        <li><a href="#">MIZUNO</a></li>
+        <li><a href="#">MORMAII</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <div class="banner">
+        <img src="passo agil/banner.png.png" alt="Banner">
+      </div>
+      <div class="genero">
+        <span>MASCULINO 🔍</span>
+        <span>FEMININO 🔍</span>
+        <span>INFANTIL 🔍</span>
+      </div>
+      <div class="produtos">
+        <img src="passo agil/tenis1.jpg.png" alt="Tênis Nike 1">
+        <img src="passo agil/tenis2.png.png" alt="Tênis Puma">
+        <img src="passo agil/tenis3.png.png" alt="Tênis Nike 3">
+      </div>
+    </main>
+
+    <a href="passo agil/nike.html* 
+  class="flecha-proxima">➡️</a>
+  </div>
+</body>
+</html>

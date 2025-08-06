@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e6f7f2;
+}
+
+/* Botão de seta */
+.next-page {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+/* Login */
+.login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-container {
+  text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-container input,
+.login-container button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+}

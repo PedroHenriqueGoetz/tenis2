@@ -1,0 +1,54 @@
+/* Reset padrão */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página com fundo claro e centralizado */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #dce8db;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container central da mensagem */
+.mensagem-container {
+  text-align: center;
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Título da mensagem */
+.mensagem-container h1 {
+  color: green;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* Texto abaixo do título */
+.mensagem-container p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* Botão de voltar ao menu */
+.botao-voltar {
+  display: inline-block;
+  background-color: #3b8132;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.botao-voltar:hover {
+  background-color: #2f6b28;
+}
